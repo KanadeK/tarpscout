@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/KanadeK/tarpscout/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/tarpscout/actions/workflows/ci.yml)
 [![Python 3.11–3.14](https://img.shields.io/badge/Python-3.11--3.14-3776AB)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 TarpScout is an offline command-line solver for the campsite you actually
 measured. Give it support locations and attachment heights, stakeable polygons,
